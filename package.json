@@ -16,8 +16,8 @@
     "@noble/secp256k1": "3.2.0"
   },
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.4.0",
+    "@cloudflare/vitest-plugin": "1.13.2",
     "vitest": "4.1.11",
-    "wrangler": "4.146.0"
+    "wrangler": "4.177.0"
   }
 }
